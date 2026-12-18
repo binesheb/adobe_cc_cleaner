@@ -78,3 +78,25 @@ Documentation changes may proceed safely. Production, credentials, personal data
 | Date | Result |
 |---|---|
 | 2026-12-14 | Standard roadmap baseline created; project-specific state remains NOT ASSESSED pending evidence-based review |
+
+
+## Governance addendum — phased milestones and observability
+
+This supplements the canonical roadmap and does not assert that controls are already implemented.
+
+### Phased milestones
+
+| Phase | Deliverable | Owner | Status | Dependencies | Acceptance evidence |
+|---|---|---|---|---|---|
+| 1. Baseline | Confirm scope, lifecycle, requirements/PRD traceability, architecture and ADRs | NOT ASSIGNED | NOT ASSESSED | Project context | Approved traceability and ADR record |
+| 2. Engineering | Implement prioritized work with unit, integration and regression tests | NOT ASSIGNED | NOT ASSESSED | Phase 1 | Reproducible build and passing tests |
+| 3. Assurance | Complete risk-appropriate SAST, SCA, secret, license and supply-chain checks | NOT ASSIGNED | NOT ASSESSED | Phase 2 | Scan evidence and dispositioned findings |
+| 4. Release | Verify deployment, rollback, operational documentation and recovery | NOT ASSIGNED | NOT ASSESSED | Phase 3 | Release and rollback evidence |
+
+### Operations, observability and incident response
+
+Define project-appropriate health signals, structured logs, metrics, diagnostics, alert thresholds, audit events, retention limits and escalation/runbook links. Desktop/Windows utilities should expose safe operation outcomes, error diagnostics and update integrity without logging personal files or secrets. Define support collection boundaries and retention. Existing instrumentation and operational tests remain NOT ASSESSED until verified in source and runtime evidence.
+
+### Release-gate evidence
+
+Record build/test commands and results, SAST/SCA/secret/license outputs, applicable packaging/update integrity checks, SBOM and provenance where feasible, least-privilege CI review, deployment/rollback evidence and recovery evidence where stateful data exists. Apply NIST SSDF SP 800-218 v1.1, CWE classifications, SLSA and OpenSSF Scorecard practices; apply OWASP ASVS 5.0.0 only where web/API components exist, and relevant CIS/vendor guidance for the target platform. Do not claim compliance from this checklist. Status remains NOT ASSESSED until evidence, reviewer and review date are recorded.
